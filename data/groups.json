@@ -1,5 +1,24 @@
 [
   {
+    "id": "lowcode-reddit-hub",
+    "title": "r/LowCode Enterprise Developers",
+    "platform": "Reddit",
+    "category": "Low-Code",
+    "memberCount": "8,500+ members",
+    "description": "Analyzing enterprise low-code ecosystems, developer governance, security protocols, and citizen developer empowerment programs.",
+    "joinUrl": "https://www.reddit.com/r/LowCode/",
+    "tags": [
+      "low-code",
+      "enterprise",
+      "development",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06"
+  },
+  {
     "id": "automate-reddit-hub",
     "title": "r/Automate Workflow Optimization",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02"
   },
   {
@@ -1127,24 +1146,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "id": "lowcode-reddit-hub",
-    "title": "r/LowCode Enterprise Developers",
-    "platform": "Reddit",
-    "category": "Low-Code",
-    "memberCount": "8,500+ members",
-    "description": "Analyzing enterprise low-code ecosystems, developer governance, security protocols, and citizen developer empowerment programs.",
-    "joinUrl": "https://www.reddit.com/r/LowCode/",
-    "tags": [
-      "low-code",
-      "enterprise",
-      "development",
-      "verified"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "nocode-founders-discord",
