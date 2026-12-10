@@ -1,5 +1,24 @@
 [
   {
+    "id": "n8n-guild-discord",
+    "title": "n8n Workflow Automation Guild",
+    "platform": "Discord",
+    "category": "n8n Workflows",
+    "memberCount": "35,000+ members",
+    "description": "Official n8n community server with direct core maintainer access, community node templates, and self-hosted server debugging.",
+    "joinUrl": "https://discord.gg/n8n",
+    "tags": [
+      "n8n",
+      "discord",
+      "automation",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "bubble-devs-discord",
     "title": "Bubble Official Community Forum",
     "platform": "Forum",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -1203,24 +1222,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "id": "n8n-guild-discord",
-    "title": "n8n Workflow Automation Guild",
-    "platform": "Discord",
-    "category": "n8n Workflows",
-    "memberCount": "35,000+ members",
-    "description": "Official n8n community server with direct core maintainer access, community node templates, and self-hosted server debugging.",
-    "joinUrl": "https://discord.gg/n8n",
-    "tags": [
-      "n8n",
-      "discord",
-      "automation",
-      "verified"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "flutterflow-official-discord",
