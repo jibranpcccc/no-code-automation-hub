@@ -1,5 +1,24 @@
 [
   {
+    "id": "flutterflow-official-discord",
+    "title": "Flutter & App Builders Official Discord",
+    "platform": "Discord",
+    "category": "FlutterFlow",
+    "memberCount": "38,000+ members",
+    "description": "Interactive developer community for building Flutter apps visually with instant peer assistance, code snippets, and feature previews.",
+    "joinUrl": "https://discord.gg/flutter",
+    "tags": [
+      "flutterflow",
+      "discord",
+      "mobile",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "n8n-guild-discord",
     "title": "n8n Workflow Automation Guild",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -1222,24 +1241,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "id": "flutterflow-official-discord",
-    "title": "Flutter & App Builders Official Discord",
-    "platform": "Discord",
-    "category": "FlutterFlow",
-    "memberCount": "38,000+ members",
-    "description": "Interactive developer community for building Flutter apps visually with instant peer assistance, code snippets, and feature previews.",
-    "joinUrl": "https://discord.gg/flutter",
-    "tags": [
-      "flutterflow",
-      "discord",
-      "mobile",
-      "verified"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "airtable-builders-discord",
