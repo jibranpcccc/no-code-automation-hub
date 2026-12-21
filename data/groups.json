@@ -1,5 +1,24 @@
 [
   {
+    "id": "notion-creative-discord",
+    "title": "Obsidian & PKM Community Discord",
+    "platform": "Discord",
+    "category": "Notion",
+    "memberCount": "29,000+ members",
+    "description": "Active Discord hub for Notion enthusiasts discussing template engineering, formula crafting, and automated integrations.",
+    "joinUrl": "https://discord.gg/obsidian",
+    "tags": [
+      "notion",
+      "discord",
+      "productivity",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "airtable-builders-discord",
     "title": "Airtable Official Community Forum",
     "platform": "Forum",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -1260,24 +1279,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "id": "notion-creative-discord",
-    "title": "Obsidian & PKM Community Discord",
-    "platform": "Discord",
-    "category": "Notion",
-    "memberCount": "29,000+ members",
-    "description": "Active Discord hub for Notion enthusiasts discussing template engineering, formula crafting, and automated integrations.",
-    "joinUrl": "https://discord.gg/obsidian",
-    "tags": [
-      "notion",
-      "discord",
-      "productivity",
-      "verified"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "make-automation-discord",
